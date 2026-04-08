@@ -1,0 +1,262 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 28px;
+  background: rgba(255, 251, 235, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(92, 58, 33, 0.18);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #3d2314;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #6b4423, #4a2c18);
+  color: #fff4dc;
+  font-weight: 800;
+}
+
+.brand-title {
+  font-weight: 700;
+  margin: 0;
+}
+
+.brand-tag {
+  font-size: 0.78rem;
+  color: #6b4a2e;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: #4a301c;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.cart-chip {
+  background: #5c3d2e;
+  color: #fff9ec !important;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.hero {
+  padding: 72px 24px 56px;
+  text-align: center;
+  background: radial-gradient(ellipse 120% 80% at 50% -10%, #fffef8 0%, #fdeeb8 35%, #f5d98a 70%, #e8c45c 100%);
+}
+
+.hero-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.75) 0%,
+    rgba(255, 248, 220, 0.45) 45%,
+    transparent 72%
+  );
+  box-shadow:
+    0 14px 40px rgba(45, 28, 14, 0.14),
+    0 0 0 1px rgba(92, 58, 33, 0.12);
+}
+
+.hero-logo {
+  width: min(300px, 88%);
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 12px 28px rgba(35, 22, 12, 0.35))
+    drop-shadow(0 4px 12px rgba(35, 22, 12, 0.22));
+}
+
+.pill {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid rgba(92, 58, 33, 0.28);
+  border-radius: 999px;
+  color: #5c3d2e;
+  background: rgba(255, 252, 240, 0.65);
+}
+
+.hero-alt-title {
+  margin: 18px 0 6px;
+  color: #4a2c18;
+  font-size: clamp(1.15rem, 2.7vw, 1.8rem);
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  font-family: "Noto Sans Devanagari", "Mangal", "Segoe UI", sans-serif;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  color: #3d2314;
+  margin: 16px auto;
+  max-width: 720px;
+}
+
+.hero-sub {
+  max-width: 720px;
+  margin: 0 auto 24px;
+  color: #5c3d2e;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  font-weight: 600;
+}
+
+.hero-cta {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  background: linear-gradient(180deg, #6b4423 0%, #4a2c18 100%);
+  color: #fff9ec;
+  font-weight: 700;
+  box-shadow: 0 4px 16px rgba(45, 28, 14, 0.25);
+}
+
+.section-wrap {
+  padding: 48px 24px;
+}
+
+.section-wrap h2 {
+  color: #3d2314;
+}
+
+.category-grid,
+.product-grid,
+.review-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+.menu-section {
+  margin-top: 26px;
+}
+
+.menu-section-title {
+  margin: 0 0 12px;
+  color: #3d2314;
+}
+
+.category-card,
+.product-card,
+.review-card,
+.cart-row {
+  border: 1px solid rgba(92, 58, 33, 0.2);
+  background: #fffef8;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 4px 20px rgba(45, 28, 14, 0.06);
+}
+
+.product-tag {
+  color: #6b4423;
+  font-size: 0.85rem;
+}
+
+.product-card h3 {
+  color: #3d2314;
+  margin: 6px 0;
+}
+
+.product-price {
+  color: #5c3d2e;
+}
+
+.price-note {
+  margin: 0 0 12px;
+  color: #6b4a2e;
+  font-size: 0.9rem;
+}
+
+button {
+  border: none;
+  background: linear-gradient(180deg, #6b4423 0%, #4a2c18 100%);
+  color: #fff9ec;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.review-card span {
+  color: #6b4a2e;
+  font-size: 0.85rem;
+}
+
+.offer-card {
+  margin-top: 24px;
+  border: 1px solid rgba(92, 58, 33, 0.22);
+  background: linear-gradient(145deg, #fff9e8, #fff2d4);
+  border-radius: 14px;
+  padding: 16px;
+  text-align: left;
+}
+
+.offer-card h3 {
+  margin: 0 0 8px;
+  color: #3d2314;
+}
+
+.offer-contact {
+  color: #4a301c;
+  font-weight: 600;
+}
+
+.cart-page {
+  padding: 36px 24px;
+}
+
+.cart-page h2,
+.cart-page h3 {
+  color: #3d2314;
+}
+
+.cart-list {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.cart-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+@media (max-width: 720px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+  }
+}

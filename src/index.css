@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(180deg, #fdf6de 0%, #f7e4a8 50%, #f2d678 100%);
+  background-attachment: fixed;
+  color: #3d2314;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
